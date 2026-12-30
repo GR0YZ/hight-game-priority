@@ -12,10 +12,10 @@
 
 | Файл | Игра | Процесс |
 | :--- | :--- | :--- |
-| [cs2_high_priority.reg](https://github.com/Groyz-soft/hight-game-priority/releases/tag/release) | Counter-Strike 2 | cs2.exe |
-| [deadlock_high_priority.reg](https://github.com/Groyz-soft/hight-game-priority/releases/tag/release) | Deadlock | deadlock.exe |
-| [dota2_high_priority.reg](https://github.com/Groyz-soft/hight-game-priority/releases/tag/release) | Dota 2 | dota2.exe |
-| [hoi4_high_priority.reg](https://github.com/Groyz-soft/hight-game-priority/releases/tag/release) | Hearts of Iron IV | hoi4.exe |
+| [cs2_high_priority.reg](https://github.com/GR0YZ/hight-game-priority/releases/tag/release) | Counter-Strike 2 | cs2.exe |
+| [deadlock_high_priority.reg](https://github.com/GR0YZ/hight-game-priority/releases/tag/release) | Deadlock | deadlock.exe |
+| [dota2_high_priority.reg](https://github.com/GR0YZ/hight-game-priority/releases/tag/release) | Dota 2 | dota2.exe |
+| [hoi4_high_priority.reg](https://github.com/GR0YZ/hight-game-priority/releases/tag/release) | Hearts of Iron IV | hoi4.exe |
 
 ---
 
